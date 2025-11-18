@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Html Final Project</title>
+     
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+
+      header {
+         background-color: #333;
+         color: white;
+         padding: 1rem 0;
+          
+      }
+
+      
+      header nav ul{
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0;
+      }
+
+      header nav ul li {
+        margin:0 15px;
+      }
+
+
+      header nav ul li a{
+        color:#fff;
+        text-decoration: none;
+      }
+
+      section {
+        padding: 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      
+
+      h1, h2 {
+        text-align: center;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+
+      }
+
+      table, th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+      }
+
+       th {
+        background-color:#f4f4f4;
+       }
+ 
+      form {
+     
+         padding: 8px;
+         color: black;
+          
+      }
+      label, input {
+         display: block;
+         margin-top: 10px;
+      }
+      input {
+         padding: 5px;
+      }
+      
+
+      footer {
+        background-color: #333;
+        color:#fff;
+        text-align: center;
+         
+      }
+
+      footer a {
+        color:#fff ;
+      }
+    </style>  
+  </head>
+  <body>
+
+    <header>
+      <nav>
+        <ul>
+          <li>
+            <a href="#home">Home</a>
+          </li>
+          <li>
+            <a href="#about">About</a>
+          </li>
+          <li>
+            <a href="#project">Project</a>
+          </li>
+          <li>
+            <a href="#contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+     <main>
+
+
+<!-- header section -->
+
+      <section id="home">
+        <h1>Welcome to My Portfolio</h1>
+        <p>Hello! I'm Mark a passionate web developer</p> <br>
+        <div>
+          <img src="images/cropped_circle_image.png" width="120" alt="profile images">
+        </div>
+      </section>
+ 
+<!--About section -->
+
+      <section id="about">
+        <h2>About Me</h2> <br>  
+         <article>
+          <h3>About My Section</h3>
+          <p>I am a web developer specializing in building and optimizing
+          user-focused websites.</p>
+         </article>
+         <blockquote>"Code is like humor. When you have to explain it, it's bad."</blockquote>
+
+      </section>
+
+<!-- project section -->
+
+      <section id="project">
+        <h2>My Project</h2> 
+        <table>
+          <thead>
+            <tr>
+              <th>Project Name</th>
+              <th>Description</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+
+          <tbody> 
+          <tr>
+            <td>Project 1</td>
+            <td>A web application for managing tasks.</td>
+            <td><a href="#">View Project</a></td>
+          </tr>
+
+          <tr>
+            <td>Project 2</td>
+            <td>A portfolio website to showcase my work</td>
+            <td><a href="#">View Project</a></td>
+          </tr>
+        </table>
+        </tbody>
+      </section>
+
+<!-- contact section -->
+
+      <section id="contact">
+        <h2>Contact Me</h2> <br>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" name="name" id="name"/>
+        
+
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email"/>
+
+             <label for="message">Message:</label>
+             <textarea name="message" id="message" rows="4" cols="22"></textarea> <br> <br>
+ 
+          <button type="submit">Send Message</button>
+           
+        </form>
+      </section>
+    </main>
+
+<!-- footer section -->
+
+    <footer>
+      <section id="footer">
+        <p>© 2025 Salauddin. All rights reserved.</p>
+        <p>Connect with me on 
+        <a href="#">GitHub</a> | 
+        <a href="#">LinkedIn</a>
+       </p>
+     </section>
+    </footer>
+  </body>
+</html>
